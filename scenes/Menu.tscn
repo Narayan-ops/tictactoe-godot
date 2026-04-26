@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://b6ae1lljjvc4h"]
+
+[ext_resource type="Script" uid="uid://cp7yyg176r4kj" path="res://scripts/Menu.gd" id="1_xdvgc"]
+[ext_resource type="FontFile" uid="uid://cv3m8kli2knh7" path="res://fonts/BebasNeue-Regular.ttf" id="2_upctu"]
+[ext_resource type="FontFile" uid="uid://bdksrr3kvqa8h" path="res://fonts/DMSans-Regular.ttf" id="3_o0tnf"]
+[ext_resource type="FontFile" uid="uid://cq4bjfvrg3f6g" path="res://fonts/DMSans-Medium.ttf" id="4_jmdev"]
+
+[sub_resource type="Theme" id="Theme_11y2r"]
+
+[sub_resource type="Theme" id="Theme_o0tnf"]
+resource_local_to_scene = true
+
+[sub_resource type="Theme" id="Theme_b6cxs"]
+
+[sub_resource type="Theme" id="Theme_aaywf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1abgu"]
+bg_color = Color(0.050980393, 0.050980393, 0.05882353, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.22745098, 0.22745098, 0.2509804, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yt8fu"]
+bg_color = Color(0.7882353, 0.6666667, 0.2901961, 1)
+border_color = Color(0.7882353, 0.6666667, 0.2901961, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4umqm"]
+bg_color = Color(0.9098039, 0.7882353, 0.41568628, 1)
+border_color = Color(0.9098039, 0.7882353, 0.41568628, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[node name="Menu" type="Control" unique_id=2039244239]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xdvgc")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=658663470]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_11y2r")
+color = Color(0.050980393, 0.050980393, 0.05882353, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="ColorRect" unique_id=1883222860]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect/CenterContainer" unique_id=810219856]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="Label" type="Label" parent="ColorRect/CenterContainer/VBoxContainer" unique_id=579200107]
+layout_mode = 2
+theme = SubResource("Theme_o0tnf")
+theme_override_colors/font_color = Color(0.939739, 0.9279912, 0.90057987, 1)
+theme_override_fonts/font = ExtResource("2_upctu")
+theme_override_font_sizes/font_size = 90
+text = "Tic
+Tac
+Toe"
+horizontal_alignment = 1
+
+[node name="SubtitleLable" type="Label" parent="ColorRect/CenterContainer/VBoxContainer" unique_id=810589855]
+layout_mode = 2
+theme = SubResource("Theme_b6cxs")
+theme_override_colors/font_color = Color(0.9098039, 0.7882353, 0.41568628, 1)
+theme_override_fonts/font = ExtResource("3_o0tnf")
+theme_override_font_sizes/font_size = 11
+text = "Choose your battle"
+horizontal_alignment = 1
+
+[node name="TwoPlayerButton" type="Button" parent="ColorRect/CenterContainer/VBoxContainer" unique_id=1161134439]
+custom_minimum_size = Vector2(220, 48)
+layout_mode = 2
+theme = SubResource("Theme_aaywf")
+theme_override_colors/font_color = Color(0.9411765, 0.92941177, 0.9019608, 1)
+theme_override_colors/font_pressed_color = Color(0.050980393, 0.050980393, 0.05882353, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.050980393, 0.050980393, 0.05882353, 1)
+theme_override_fonts/font = ExtResource("4_jmdev")
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_1abgu")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_yt8fu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4umqm")
+text = "TWO PLAYERS"
+
+[node name="VsComputerButton" type="Button" parent="ColorRect/CenterContainer/VBoxContainer" unique_id=1520226604]
+custom_minimum_size = Vector2(220, 48)
+layout_mode = 2
+theme = SubResource("Theme_aaywf")
+theme_override_colors/font_color = Color(0.9411765, 0.92941177, 0.9019608, 1)
+theme_override_colors/font_pressed_color = Color(0.050980393, 0.050980393, 0.05882353, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.050980393, 0.050980393, 0.05882353, 1)
+theme_override_fonts/font = ExtResource("4_jmdev")
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_1abgu")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_yt8fu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4umqm")
+text = "VS COMPUTER"
+
+[node name="OnlineButton" type="Button" parent="ColorRect/CenterContainer/VBoxContainer" unique_id=2143486556]
+custom_minimum_size = Vector2(220, 48)
+layout_mode = 2
+theme = SubResource("Theme_aaywf")
+theme_override_colors/font_color = Color(0.9411765, 0.92941177, 0.9019608, 1)
+theme_override_colors/font_pressed_color = Color(0.050980393, 0.050980393, 0.05882353, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.050980393, 0.050980393, 0.05882353, 1)
+theme_override_fonts/font = ExtResource("4_jmdev")
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_1abgu")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_yt8fu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4umqm")
+text = "PLAY ONLINE"
